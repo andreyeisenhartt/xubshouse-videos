@@ -1,2 +1,2 @@
 # xubshouse-videos
-Vídeos do Xubs House
+Vídeos publicados do Xubs House (@xubshouse).
